@@ -58,3 +58,8 @@ submodule to its latest `main` commit. It stops if `cordis/` has local changes.
 > A Git submodule is intentionally pinned to a commit. Run the update script
 > and commit the changed `cordis` gitlink whenever this workspace should adopt
 > a newer upstream revision.
+
+## Community
+
+- ⭐ Support ACRYL: [github.com/acryldev/acryl](https://github.com/acryldev/acryl)
+- 💬 Join the ACRYL discussion on [Discord](https://discord.gg/9bcTjqCa3)
