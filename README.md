@@ -62,4 +62,4 @@ submodule to its latest `main` commit. It stops if `cordis/` has local changes.
 ## Community
 
 - ⭐ Support ACRYL: [github.com/acryldev/acryl](https://github.com/acryldev/acryl)
-- 💬 Join the ACRYL discussion on [Discord](https://discord.gg/9bcTjqCa3)
+- 💬 Join the ACRYL discussion on [Discord](https://discord.gg/cY9KXMex69)
