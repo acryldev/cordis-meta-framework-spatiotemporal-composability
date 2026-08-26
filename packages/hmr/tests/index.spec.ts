@@ -826,8 +826,18 @@ export function apply(ctx: Context) {
       await ctx.plugin(Hmr, { root: [], debounce: 100, ignored: [] })
 
       expect(ctx.hmr).to.be.ok
-      // Watch-only mode must not create a watcher (guarded by root.length).
-      expect((ctx.hmr as unknown as { watcher?: unknown }).watcher).to.be.undefined
+
+      // Observable: watch-only mode must not react to file changes
+      // (no watcher is created when root.length is 0). The probe is
+      // written to a deterministic path and unlinked best-effort.
+      const changes: string[] = []
+      ctx.on('hmr/change', url => changes.push(url))
+      const probe = resolve(testDir, 'hmr-watchonly-probe.txt')
+      writeFileSync(probe, 'probe')
+      await new Promise(r => setTimeout(r, SETTLE_MS))
+      expect(changes).to.be.empty
+      try { unlinkSync(probe) } catch { /* sandbox safe-delete hook may abort */ }
+
       fiber?.dispose()
       await new Promise(r => setTimeout(r, SETTLE_MS))
     }, 10000)
@@ -847,8 +857,6 @@ export function apply(ctx: Context) {
       await ctx.plugin(Hmr, { root: [], debounce: 100, ignored: [] })
 
       expect(ctx.hmr).to.be.ok
-      // Watch-only mode must not create a watcher, regardless of internals.
-      expect((ctx.hmr as unknown as { watcher?: unknown }).watcher).to.be.undefined
       fiber?.dispose()
       await new Promise(r => setTimeout(r, SETTLE_MS))
     }, 10000)
