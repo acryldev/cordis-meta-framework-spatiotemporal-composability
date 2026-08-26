@@ -22,10 +22,10 @@ This repository is published as a static documentation site. It is served
 from the repository root, so every folder and file is reachable by its real
 path (e.g. the visual explainers live under `visuals/`).
 
-- **Site homepage:** <https://acryldev.github.io/cordis-meta-framework-spatiotemporal-composability/>
-- **Coding-agent guide:** <https://acryldev.github.io/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-coding-agent-guide.html>
-- **Framework explainer:** <https://acryldev.github.io/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-framework-explainer.html>
-- **Paper explainer:** <https://acryldev.github.io/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-paper-spatiotemporal-composability.html>
+- **Site homepage:** <https://acryl.dev/cordis-meta-framework-spatiotemporal-composability/>
+- **Coding-agent guide:** <https://acryl.dev/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-coding-agent-guide.html>
+- **Framework explainer:** <https://acryl.dev/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-framework-explainer.html>
+- **Paper explainer:** <https://acryl.dev/cordis-meta-framework-spatiotemporal-composability/visuals/cordis-paper-spatiotemporal-composability.html>
 
 >The site uses a `.nojekyll` marker so files are served verbatim as a static
 > webserver (no Jekyll build) — paths map 1:1 to repository paths.
