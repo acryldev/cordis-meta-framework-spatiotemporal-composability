@@ -1,0 +1,4 @@
+[submodule "cordis"]
+	path = cordis
+	url = https://github.com/cordiverse/cordis.git
+	branch = main
