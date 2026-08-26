@@ -4,6 +4,20 @@ This repository contains documentation, tutorials, and helper scripts for
 [ Cordis ](https://github.com/cordiverse/cordis). The upstream source is
 tracked as the `cordis/` Git submodule on its `main` branch.
 
+
+<div align="center">
+  <h1 id="satori">Cordis</h1>
+</div>
+
+A Meta-Framework of Spatiotemporal Composability.
+
+**Cordis is under active development. The API is not yet stable and may change without notice.**
+
+- Paper: [_A Programming Paradigm for Spatiotemporal Composability_](https://github.com/cordiverse/paper)
+- Documentation: [cordis-primer](https://deepseek-harness.github.io/deepseek-harness/reference/cordis-primer)
+
+
+
 ## Clone and initialize
 
 ```bash
